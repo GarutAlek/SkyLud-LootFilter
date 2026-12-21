@@ -1,0 +1,701 @@
+{
+  "gold_minimum": 1,
+  "hide_gold": false,
+  "equipment": {
+    "classes": {
+      "Life Flasks": {
+        "show_quality": 0,
+        "levels": {
+          "Normal": null,
+          "Magic": null
+        },
+        "bases": {
+          "Ultimate Life Flask": {
+            "Normal": 0,
+            "Magic": 0
+          }
+        }
+      },
+      "Mana Flasks": {
+        "show_quality": 0,
+        "levels": {
+          "Normal": null,
+          "Magic": null
+        },
+        "bases": {
+          "Ultimate Mana Flask": {
+            "Normal": 0,
+            "Magic": 0
+          }
+        }
+      }
+    }
+  },
+  "categories": {
+    "Currency": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Fragments": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Abyssal Bones": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Uncut Gems": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Lineage Gems": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Essences": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Soul Cores": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Idols": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Runes": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Omens": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Expedition": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Liquid Emotions": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Catalysts": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Verisium": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Weapons": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Armours": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Accessories": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Flasks": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Charms": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Jewels": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Relics": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Unique Tablets": {
+      "unique": true,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    },
+    "Precursor Tablets": {
+      "unique": false,
+      "exceptions": [],
+      "tiers": {
+        "tier_1": {
+          "style": "style_1",
+          "minimum": "5 divine",
+          "visible": true
+        },
+        "tier_2": {
+          "style": "style_2",
+          "minimum": "0.5 divine",
+          "visible": true
+        },
+        "tier_3": {
+          "style": "style_3",
+          "minimum": "1 exalted",
+          "visible": true
+        },
+        "tier_Hide": {
+          "style": "style_4"
+        },
+        "tier_exception": {
+          "style": "style_5"
+        }
+      }
+    }
+  },
+  "styles": {
+    "style_1": [
+      "Show",
+      "SetFontSize 45",
+      "SetTextColor 223 0 255 255",
+      "SetBorderColor 192 0 255 255",
+      "SetBackgroundColor 255 255 255 255",
+      "PlayAlertSound 6 300",
+      "PlayEffect Purple",
+      "MinimapIcon 0 Purple Star"
+    ],
+    "style_2": [
+      "Show",
+      "SetFontSize 45",
+      "SetTextColor 255 25 0 255",
+      "SetBorderColor 255 25 0 255",
+      "SetBackgroundColor 255 255 255 255",
+      "PlayEffect Red",
+      "MinimapIcon 0 Red Star",
+      "PlayAlertSound 3 300"
+    ],
+    "style_3": [
+      "Show",
+      "SetFontSize 35",
+      "SetTextColor 255 149 0 255",
+      "SetBorderColor 255 149 0 255",
+      "MinimapIcon 1 Orange Circle",
+      "PlayEffect Yellow",
+      "PlayAlertSound 11 300"
+    ],
+    "style_4": [
+      "Hide",
+      "SetFontSize 32",
+      "SetTextColor 220 170 100 255"
+    ],
+    "style_5": [
+      "Show",
+      "SetFontSize 30",
+      "SetTextColor 220 170 100 255",
+      "MinimapIcon 1 Yellow Circle",
+      "PlayEffect White",
+      "PlayAlertSound 12 300"
+    ]
+  }
+}

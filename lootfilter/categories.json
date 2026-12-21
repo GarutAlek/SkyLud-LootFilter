@@ -1,0 +1,94 @@
+{
+  "Currency": {
+    "type": "Currency",
+    "availableViews": "exchange"
+  },
+  "Fragments": {
+    "type": "Fragments",
+    "availableViews": "exchange"
+  },
+  "Abyssal Bones": {
+    "type": "Abyss",
+    "availableViews": "exchange"
+  },
+  "Uncut Gems": {
+    "type": "UncutGems",
+    "availableViews": "exchange"
+  },
+  "Lineage Gems": {
+    "type": "LineageSupportGems",
+    "availableViews": "exchange"
+  },
+  "Essences": {
+    "type": "Essences",
+    "availableViews": "exchange"
+  },
+  "Soul Cores": {
+    "type": "SoulCores",
+    "availableViews": "exchange"
+  },
+  "Idols": {
+    "type": "Idols",
+    "availableViews": "exchange"
+  },
+  "Runes": {
+    "type": "Runes",
+    "availableViews": "exchange"
+  },
+  "Omens": {
+    "type": "Ritual",
+    "availableViews": "exchange"
+  },
+  "Expedition": {
+    "type": "Expedition",
+    "availableViews": "exchange"
+  },
+  "Liquid Emotions": {
+    "type": "Delirium",
+    "availableViews": "exchange"
+  },
+  "Catalysts": {
+    "type": "Breach",
+    "availableViews": "exchange"
+  },
+  "Verisium": {
+    "type": "Verisium",
+    "availableViews": "exchange"
+  },
+  "Unique Weapons": {
+    "type": "UniqueWeapons",
+    "availableViews": "stash"
+  },
+  "Unique Armours": {
+    "type": "UniqueArmours",
+    "availableViews": "stash"
+  },
+  "Unique Accessories": {
+    "type": "UniqueAccessories",
+    "availableViews": "stash"
+  },
+  "Unique Flasks": {
+    "type": "UniqueFlasks",
+    "availableViews": "stash"
+  },
+  "Unique Charms": {
+    "type": "UniqueCharms",
+    "availableViews": "stash"
+  },
+  "Unique Jewels": {
+    "type": "UniqueJewels",
+    "availableViews": "stash"
+  },
+  "Unique Relics": {
+    "type": "UniqueSanctumRelics",
+    "availableViews": "stash"
+  },
+  "Unique Tablets": {
+    "type": "UniqueTablets",
+    "availableViews": "stash"
+  },
+  "Precursor Tablets": {
+    "type": "PrecursorTablets",
+    "availableViews": "stash"
+  }
+}
